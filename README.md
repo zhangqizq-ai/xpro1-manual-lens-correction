@@ -73,7 +73,7 @@ build/build_du_card.py          card builder (distortion unlock + EXIF marker)
 
 - RE chain engine and SD dual-boot methodology: rjcalow/fujifilm-x100t-repo
   (`classic_chrome` engine, `re/` tooling).
-- Fujifilm X-Pro1 firmware analysis by Qi Zhang (this repo's author), Dec 2026.
+- Fujifilm X-Pro1 firmware analysis by zhangqizq-ai (this repo's author), Dec 2026.
 
 ## Legal
 
