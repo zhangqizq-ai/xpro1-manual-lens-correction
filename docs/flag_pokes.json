@@ -1,0 +1,72 @@
+[
+ {
+  "ram": "0x007894b0",
+  "blob": "b1",
+  "file_off": "0x00154b0",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x0078a4f0",
+  "blob": "b1",
+  "file_off": "0x00164f0",
+  "orig": "0xe7953003",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00ee5b70",
+  "blob": "b2",
+  "file_off": "0x00d6ef0",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00eebd14",
+  "blob": "b2",
+  "file_off": "0x00dd094",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00eec184",
+  "blob": "b2",
+  "file_off": "0x00dd504",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00eee958",
+  "blob": "b2",
+  "file_off": "0x00dfcd8",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00ef4a44",
+  "blob": "b2",
+  "file_off": "0x00e5dc4",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00f11444",
+  "blob": "b2",
+  "file_off": "0x01027c4",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00f122b8",
+  "blob": "b2",
+  "file_off": "0x0103638",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ },
+ {
+  "ram": "0x00f24734",
+  "blob": "b2",
+  "file_off": "0x0115ab4",
+  "orig": "0xe7933002",
+  "patched": "0xe3a03001"
+ }
+]
